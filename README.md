@@ -11,6 +11,7 @@ No account and no fee. The same input always gives the same answer, and anyone c
 - Official MCP Registry name: `com.ethtopology.platform/pofx-tools`
 - Getting started: https://platform.ethtopology.com/getting-started.txt
 - All tools and arguments: https://platform.ethtopology.com/llms.txt
+- Technical note and open pack language, citable: https://doi.org/10.5281/zenodo.24623441
 - Open pack language (write your own rules): https://platform.ethtopology.com/pack-language.txt
 
 This repository holds documentation and examples only. The service runs at the addresses above; the PoF-X kernel itself is not
@@ -93,9 +94,10 @@ Observed on 28 November 2026 (pack-language.txt, section 14): the records (30, 4
 
 ## Speed
 
-A whole kernel gate process took about 2.6 ms on a test server (mean of 20 runs, 28 November 2026). Through the public API most
-of the time is the network: the median of check_rules calls on 27 November 2026 was 484 ms. Real-time use (a control loop, a
-vehicle, a device) is what a private build of the kernel is for; ask with `request_kernel`.
+Recorded on 28 November 2026: 20 check_rules calls through the public address (two records, the replication case) had a median of
+944.5 ms (858.7 to 1173.6); most of that is the network. A whole kernel gate process was stated as about 2.6 ms on a test
+server (20 runs); no raw record of that run is published, so read it as stated, not as measured. Real-time use (a control loop,
+a vehicle, a device) is what a private build of the kernel is for; ask with `request_kernel`.
 
 ## What a result is not
 
