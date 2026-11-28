@@ -1,5 +1,7 @@
 # PoF-X tools
 
+[![PoF-X Tools MCP connector](https://glama.ai/mcp/connectors/com.ethtopology.platform/pofx-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.ethtopology.platform/pofx-tools)
+
 Free, deterministic tools for people and AI agents: check values against rule packs (public law packs such as MARPOL Annex VI,
 FuelEU Maritime and EU ETS, or your own packs), get signed time stamps anchored in Bitcoin, and read OpenTimestamps proofs.
 No account and no fee. The same input always gives the same answer, and anyone can replay it.
